@@ -1,0 +1,246 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Quicksand:wght@300;400;500;600;700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --brand: #f10e34;
+}
+
+body{
+    font-family: 'Lato', sans-serif;
+    line-height: 20px;
+    background: #f3f3f3;
+}
+
+h1, h2, h3, h4, h5, h6{
+    font-weight: 700;
+}
+
+header{
+    background-color: #222222;
+}
+
+.container{
+    max-width: 1170px;
+    margin: auto;
+}
+
+.row{
+    display: flex;
+    justify-content: space-between;
+}
+
+.top-nav{
+    font-size: 12px;
+    text-align: right;
+}
+
+.top-nav ul li{
+    display: inline;
+}
+
+.top-nav ul li a{
+    text-decoration: none;
+    color: #fff;
+    padding: 0 10px;
+    border-right: 1px solid #fff;
+}
+
+.top-nav ul li:last-child a{
+    border: none;
+}
+
+.top-nav a:hover{
+    color: var(--brand);
+}
+
+.search_txt{
+    width: 530px;
+    height: 40px;
+    padding-left: 20px;
+    border-radius: 10px 0 0 10px;
+    border: 1px solid white;
+}
+
+.search_btn{
+    background: var(--brand);
+    color: #fff;
+    padding: 13px 15px;
+    border: none;
+    border-radius: 0px 10px 10px 0px;
+}
+
+.my-3{
+    margin: 15px 0;
+}
+
+.main-menu{
+    background-color: var(--brand);
+    line-height: 50px;
+    text-transform: uppercase;
+}
+
+.main-menu li{
+    display: inline;
+}
+
+.main-menu li a{
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.main-menu li a:hover{
+    background: #222;
+}
+
+.main-menu span{
+    font-size: 33px;
+    color: #fff;
+    display: none;
+}
+
+.banner-left{
+    width: 300px;
+}
+
+.banner-left ul{
+    list-style: none;
+}
+
+.banner-left ul li{
+    line-height: 40px;
+    border-bottom: 1px solid #ccc;
+}
+
+.banner-left ul li::before{
+    content: '☑ ';
+}
+
+.banner-left ul li a{
+    color: #000;
+    text-decoration: none;
+}
+
+.banner-right{
+    width: 815px;
+}
+
+.banner-right img{
+    width: 100%;
+}
+
+.shadow{
+    background-color: #fff;
+    box-shadow: 2px 2px 2px #ccc;
+    padding: 20px;
+}
+
+.content{
+    padding: 20px 0;
+}
+
+.content-left{
+    width: 300px;
+}
+
+.content-right{
+    width: 815px;
+}
+
+.content-right .shadow img{
+    width: 250px;
+    height: 200px;
+}
+
+.shadow h2{
+    text-transform: uppercase;
+    padding: 20px 0;
+    border-bottom: 1px solid #ccc;
+    margin-bottom: 20px;
+}
+.owl-nav{
+    position: absolute;
+    top: -70px;
+    right: -20px;
+}
+
+.owl-carousel .owl-nav button.owl-next, .owl-carousel .owl-nav button.owl-prev{
+    width: 30px;
+    height: 30px;
+    background-color: var(--brand);
+    color: white;
+    /* border-radius: 50%; */
+    margin: 3px;
+}
+
+.ads{
+    padding: 20px 0;
+}
+
+.w-100{
+    width: 100%;
+}
+
+#tabs ul{
+    padding-bottom: 20px;
+}
+
+#tabs li{
+    display: inline;
+}
+
+#tabs li a{
+    text-decoration: none;
+    color: #000;
+    padding: 20px;
+}
+
+.clients{
+    background-color: var(--brand);
+    height: 100px;
+}
+
+.ftop{
+    color: white;
+    background-color: #222;
+    padding: 20px 0;
+}
+
+.fbottom{
+    background: #1f1e1e;
+    padding: 15px 0;
+    text-align: center;
+}
+
+.fbottom li{
+    display: inline;
+}
+
+.fbottom li a{
+    text-decoration: none;
+    padding: 0 10px;
+    color: white;
+}
+
+.pt{
+    padding-top: 20px;
+    color: white;
+}
+
+.ftop li i{
+    color: var(--brand);
+    width: 30px;
+}
+
+.ftop ul{
+    list-style: none;
+}
+
+.ftop ul li{
+    line-height: 30px;
+}
